@@ -1,0 +1,9 @@
+{
+  "name": "wrapwizzard",
+  "version": "1.0.0",
+  "description": "Vehicle wrap company draft site - wrapwizzard",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "build": "echo 'Static site - no build needed'"
+  }
+}
